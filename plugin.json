@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lensmor",
+  "displayName": "Lensmor",
+  "version": "1.0.0",
+  "description": "Research global B2B trade shows, exhibitors, target accounts, and decision-makers, and draft tailored pre-show outreach.",
+  "logo": "assets/lensmor-logo.png",
+  "suggestedPrompts": [
+    "Find relevant trade shows and exhibitors for my target market.",
+    "Research a company and show redacted contact summaries.",
+    "Compare an event audience before I select prospects."
+  ],
+  "author": {
+    "name": "Lensmor",
+    "url": "https://www.lensmor.com/"
+  },
+  "homepage": "https://help.lensmor.com/en",
+  "license": "ISC",
+  "keywords": [
+    "events",
+    "trade-shows",
+    "exhibitors",
+    "b2b",
+    "sales",
+    "gtm",
+    "contacts",
+    "prospecting"
+  ],
+  "repository": "https://github.com/LensmorOfficial/lensmor-antigravity-plugin"
+}
